@@ -1,0 +1,100 @@
+.archive-cover{container-type:inline-size}
+.archive-cover>img:first-child{position:absolute;inset:0;height:100%;object-fit:cover;transition:transform .5s}
+.works article:hover .archive-cover>img:first-child{transform:scale(1.045)}
+.maxrecipes-art{background:#694225}
+.rajalum-art{background:#11263a}
+.rajalum-art span{position:absolute;top:8%;left:7%;color:white;font-weight:700;letter-spacing:.13em;font-size:4.8cqw;display:flex;align-items:center;gap:2cqw}
+.rajalum-art span:before{content:'';display:block;background:repeating-linear-gradient(90deg,#9fe3ee 0 1.05cqw,transparent 1.05cqw 1.6cqw);width:4.45cqw;height:4.2cqw;transform:skew(-21deg)}
+.woofycity-art{background:#ff8826}
+.woofycity-art>img:first-child{object-fit:contain;object-position:bottom;width:92%;left:6%;top:7%}
+.woofycity-art>img+img{position:absolute;width:18%;top:6%;left:4%;transform:rotate(-13deg)}
+.archive .panel h3{margin-top:13px}
+.archive .type{line-height:1.55}
+#maxrecipes .switcher{margin-top:20px}
+#recipe-site a{cursor:zoom-in}
+#recipe-mark img{background:#1c2d24;max-height:410px;object-fit:contain}
+.pet,.atelier{color-scheme:light;border-radius:16px;margin-top:23px;overflow:hidden;container-type:inline-size;letter-spacing:-.02em}
+.pet :focus-visible,.atelier :focus-visible{outline:3px solid #215aaa;outline-offset:2px}
+.atelier{background:#f1f5f8;color:#11263a}
+.al-head{display:flex;align-items:center;background:#11263a;color:white}
+.al-head>div{padding:4%;width:58%}
+.al-head b{display:block;font-size:12px;color:#9fe3ee;letter-spacing:.16em}
+.al-head strong{display:block;margin:9px 0 3px;font-size:clamp(20px,4.3cqw,34px);line-height:1.05;letter-spacing:-.045em}
+.al-head span{font-size:13px;color:#cbdae6}
+.al-head img{width:42%}
+.al-body{padding:4%}
+.al-settings{display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+.al-settings label{display:grid;gap:5px;font-size:13px;font-weight:600;flex:auto}
+.al-settings input,.al-settings select{width:100%;min-width:0;color:inherit;background:white;border:1px solid #bdcbd5;font-weight:500;font-size:16px;padding:9px;border-radius:7px;height:45px}
+.al-settings label+label{flex:0 1 105px}
+.atelier table{border-collapse:collapse;width:100%;text-align:right;margin-block:16px 8px;font-variant-numeric:tabular-nums}
+.atelier th,.atelier td{padding:9px 0;border-bottom:1px solid #d2dfe7;font-weight:500}
+.atelier th:first-child{text-align:left}
+.atelier thead{color:#475971;font-size:13px}
+.atelier meter{display:block;width:85%;max-width:138px;height:8px;margin-top:3px}
+.atelier td:last-child{font-weight:700;color:#126547}
+.atelier td.short{color:#b52322}
+#al-note{font-size:14px;display:block;padding:8px 0}
+.al-buttons{display:flex;gap:12px;margin-top:10px;flex-wrap:wrap}
+.al-buttons button{padding:9px 16px;color:white;background:#11263a;border-radius:7px;font-size:14px;font-weight:600}
+.al-buttons button+button{background:transparent;color:#11263a;border:1px solid #95a9b9}
+.al-buttons button:disabled{opacity:.44;cursor:not-allowed}
+.pet{background:#fffaf0;color:#201d1a}
+.pet-bar,.pet-bar button,.pet-summary,.pet-line,.pet-item div,#pet-choices{display:flex;align-items:center;gap:9px}
+.pet-bar{padding:12px 4%}
+.pet-bar img{width:clamp(43px,8cqw,60px)}
+.pet-bar strong{font-size:clamp(18px,4cqw,28px);letter-spacing:-.055em}
+.pet-bar button{margin-left:auto;font-weight:600;font-size:14px;border-radius:40px;border:1px solid #2b231b;padding:7px 9px}
+.pet-bar b{background:#ff8826;min-width:22px;border-radius:22px;padding-inline:3px}
+.pet-hero{display:flex;align-items:center;position:relative;background:#ff902f;overflow:hidden;min-height:37cqw}
+.pet-hero>div{position:relative;width:55%;padding:6% 0 6% 5%}
+.pet-hero strong{font-size:5.65cqw;line-height:1;letter-spacing:-.06em;display:block;text-wrap:balance}
+.pet-hero strong span{color:white}
+.pet-hero img{position:absolute;bottom:-4%;right:-2%;width:51%}
+.pet-hero button,#pet-choices button,.pet-item button,.pet-line button{background:#211d1b;color:#fffaf0;font-size:14px;font-weight:600;border-radius:60px;padding:9px 15px}
+.pet-hero button{margin-top:20px}
+.pet-hero button span{margin-left:6px}
+.pet button:hover{box-shadow:0 0 0 2px #943c00}
+.pet-shop{padding:4%;scroll-margin-top:84px}
+#pet-choices{margin-bottom:16px}
+#pet-choices [aria-pressed=false]{background:#f2e9dc;color:#3c3226}
+#pet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px 12px}
+.pet-item svg{display:block;width:100%;height:auto;stroke:none;border-radius:12px}
+.pet-item strong{display:block;font-size:15px;margin:8px 0 3px}
+.pet-item div{justify-content:space-between;font-size:14px}
+.pet-item button,.pet-line button{width:36px;height:36px;padding:0;font-size:21px;flex:none}
+#pet-live{display:block;font-size:14px;font-weight:600;margin-top:9px}
+#pet-cart{padding:3% 4%;border-block:1px solid #e9d9c2;background:#fff4dd}
+.pet-summary{justify-content:space-between;font-size:17px}
+.pet-summary button{text-decoration:underline;font-size:14px}
+#pet-lines{margin-block:10px;font-size:14px}
+.pet-line{padding:8px 0;border-bottom:1px solid #e1cba8;gap:7px}
+.pet-line span{margin-right:auto}
+@container(max-width:510px){
+ #pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pet-hero>div{padding-block:9%}
+ .pet-hero button{font-size:12px;padding:8px 10px;margin-top:11px}
+ .pet-hero img{width:55%;right:-4%}
+ .pet-item strong{font-size:13px}
+ .pet-item div{font-size:13px}
+ .pet-line{font-size:12px;gap:5px}
+ .pet-line button{width:29px;height:31px}
+ #pet-choices button{font-size:13px;padding:8px 13px}
+ .atelier table{font-size:14px}
+ .al-head span,.al-head b,.atelier thead{font-size:11px}
+ .al-settings label+label{flex-grow:1}
+ .al-buttons button{padding:9px 11px;font-size:13px}
+}
+@container(max-width:335px){
+ .pet-bar strong{font-size:16px}
+ .pet-bar button{font-size:12px;gap:4px}
+ .pet-hero button span{display:none}
+ .pet-hero strong{font-size:6.6cqw}
+ .pet-item button{width:32px;height:32px}
+ .pet-item div{gap:2px}
+ .al-buttons{gap:6px}
+ .al-buttons button{padding-inline:7px}
+}
+
+#pet-review{margin-top:9px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#pet-cart{scroll-margin-top:92px}

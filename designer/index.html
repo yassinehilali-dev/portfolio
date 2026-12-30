@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Designer · Packaging studio</title>
+<meta name="description" content="Place artwork on a carton, bottle or paper bag. Adjust the material, unfold your design and export a high-resolution mockup.">
+<link rel="icon" href="assets/parcel.svg">
+<link rel="stylesheet" href="studio.css">
+<script defer src="art.js"></script>
+<script defer src="models.js"></script>
+<script defer src="render.js"></script>
+<script defer src="template.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<header>
+  <img class="wordmark" src="assets/designer.svg" alt="Designer">
+  <div class="crumb"><button id="library">My projects</button><span>/</span></div>
+  <button id="project" aria-label="Project settings" title="Project settings"><b id="name">Sola Tea</b><i data-i="down"></i></button>
+  <div class="tools">
+    <button id="undo" title="Undo (⌘Z)" aria-label="Undo" disabled><i data-i="undo"></i></button>
+    <button id="redo" title="Redo (⇧⌘Z)" aria-label="Redo" disabled><i data-i="redo"></i></button>
+    <button id="preview" class="btn subtle" aria-label="Preview"><i data-i="eye"></i><span>Preview</span></button>
+    <button id="export" class="btn primary" aria-label="Export"><i data-i="download"></i><span>Export</span></button>
+    <button id="profile" title="Workspace and shortcuts" aria-label="Workspace and shortcuts">YH</button>
+  </div>
+</header>
+<main>
+<nav aria-label="Editor tools"></nav>
+<section class="stage" aria-label="Packaging workspace">
+  <canvas id="product" tabindex="0" aria-label="Packaging preview. Drag or use arrow keys to rotate, plus and minus to zoom."></canvas>
+  <div id="modes" role="group" aria-label="View mode" class="float">
+    <button id="flat" aria-pressed="false">Dieline</button><button id="solid" aria-pressed="true"><i data-i="box"></i>3D view</button>
+  </div>
+  <div id="zoom" class="float"><button id="minus" title="Zoom out" aria-label="Zoom out"><i data-i="minus"></i></button><button id="amount" title="Reset zoom">100%</button><button id="plus" aria-label="Zoom in" title="Zoom in"><i data-i="plus"></i></button><button id="fit" title="Reset view" aria-label="Reset view"><i data-i="fit"></i></button></div>
+  <div id="tip"></div>
+  <button id="fold" class="float"></button>
+  <button id="exit" class="float" hidden><i data-i="close"></i>Exit preview</button>
+  <div id="drag" hidden>Drop artwork onto this surface</div>
+</section>
+<aside aria-label="Properties" id="properties"></aside>
+</main>
+<input type="file" id="upload" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+<input type="file" id="import" accept=".json,.designer" hidden>
+<dialog id="modal" aria-labelledby="heading"><h2 id="heading">Designer</h2></dialog>
+<div role="status" id="toast" hidden></div>
+</body>
+</html>

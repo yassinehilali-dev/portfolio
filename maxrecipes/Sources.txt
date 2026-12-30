@@ -1,0 +1,52 @@
+MaxRecipes   /   Fresh Club
+
+Photographies culinaires utilisées pour illustrer les recettes.
+Unsplash   https://unsplash.com/license
+
+Photographies du site et des trois livrets numériques
+
+berries.jpg   Strawberry desserts in glass jars
+https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1100&q=85&fit=crop
+
+chicken.jpg   Golden roast chicken in a cast iron pan
+https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=1100&q=85&fit=crop
+
+drinks.jpg   Raspberry, mint and lime drinks
+https://images.unsplash.com/photo-1497534446932-c925b458314e?w=1100&q=85&fit=crop
+
+pesto.jpg   Pesto farfalle with cherry tomatoes and leaves
+https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1100&q=85&fit=crop
+
+salad.jpg   Rainbow salad with avocado and chickpeas
+https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1100&q=85&fit=crop
+
+bowl.jpg   Salmon, edamame, sweetcorn and egg bowl
+https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1100&q=85&fit=crop
+
+salmon.jpg   Salmon fillet on a dark plate
+https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1100&q=85&fit=crop
+
+penne.jpg   Penne in tomato sauce
+https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=1100&q=85&fit=crop
+
+toast.jpg   Sliced avocado toast with egg
+https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=1100&q=85&fit=crop
+
+cake.jpg
+https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1100&q=85&fit=crop
+
+pasta.jpg
+https://unsplash.com/photos/a-white-plate-topped-with-spaghetti-and-tomatoes--9UJTnXpUXM
+https://images.unsplash.com/photo-1626844131082-256783844137?w=1320&q=85&fit=max&auto=format
+
+pancakes.jpg
+https://unsplash.com/photos/a-stack-of-pancakes-with-syrup-being-drizzled-on-top-dzlk_GjTpsM
+https://images.unsplash.com/photo-1710533820700-dd6f6623cc97?w=1320&q=85&fit=max&auto=format
+
+Températures de cuisson / Cooking temperatures
+https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+
+Typographies   /   Google Fonts. Licences OFL dans le dossier fonts.
+Bricolage Grotesque, DM Sans, Caveat.
+
+Édition de démonstration de Yassine Hilali. Recettes proposées à titre d’exemples, non testées en cuisine. Les prix et commandes sont fictifs.

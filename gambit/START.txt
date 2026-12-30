@@ -1,0 +1,50 @@
+GAMBIT   /   École d’échecs    •    Chess school    •    مدرسة الشطرنج    •    Schachschule
+
+FR
+Ouvrez index.html dans votre navigateur. Conservez les fichiers dans ce dossier.
+Commencez par Apprendre. Sélectionnez le pion e2 puis la case e4. Consultez
+Règles de base pour essayer les six pièces. Dans Brain Mode, sélectionnez un coup
+pour voir une variante, puis revenez au cours ou jouez la position contre l’ordinateur.
+Terminez cinq leçons différentes pour débloquer Sumi dans Réglages.
+Les parties et la progression restent dans ce navigateur. Évitez la navigation privée.
+
+EN
+Open index.html in a browser. Keep the folder together. No installation or internet
+connection is needed. Choose EN with the globe. Begin with Learn, select the pawn
+on e2 and then select e4. How to play shows the six pieces. In Brain Mode, choose
+a move to preview a variation, then return to the course or play the position.
+Complete five different lessons to unlock Sumi in Settings.
+Progress and matches stay in this browser. Use a regular window, not private browsing.
+
+العربية
+افتح ملف index.html في متصفحك واختر العربية من رمز الكرة الأرضية.
+احتفظ بجميع الملفات في المجلد نفسه. لا يحتاج التطبيق إلى الإنترنت أو التثبيت.
+ابدأ بقسم تعلّم، واختر البيدق في e2 ثم المربع e4. افتح «كيف تلعب» لتجربة القطع الست.
+في وضع التحليل اختر نقلة لتشاهد التفرع، ثم عد للدرس أو العب من الوضعية.
+أكمل خمسة دروس مختلفة لفتح مظهر سومي في الإعدادات.
+يُحفظ التقدم والمباريات في المتصفح نفسه. تجنب التصفح الخاص.
+
+DE
+Öffne index.html im Browser und wähle Deutsch über das Globussymbol.
+Lass alle Dateien zusammen im Ordner. Eine Installation oder Internetverbindung
+ist nicht nötig. Wähle unter Lernen den Bauern auf e2 und dann das Feld e4.
+Unter Spielregeln kannst du die sechs Figuren erkunden. Wähle im Brain Mode
+einen Zug aus, um die Variante zu sehen. Kehre dann zur Lektion zurück oder
+spiele die Stellung selbst. Nach fünf verschiedenen Lektionen ist Sumi in
+den Einstellungen verfügbar. Der Fortschritt bleibt im selben Browser gespeichert.
+Verwende ein normales Browserfenster.
+
+GAMBIT   /   Local files
+index.html        Open here
+app.js            Lessons, games, replay and local progress
+lessons.js        33 guided positions in five chapters
+tactics.js        24 mate challenges
+words.js          French, English, Arabic and German interface
+brain.js          Local computer opponent and analysis
+art.js, wood.js   3D walnut chess set and interface icons
+chess.js          Chess rules, chess.js 1.4.0, BSD-2-Clause
+assets/           Board art, pieces, Plus Jakarta Sans, Alexandria and licenses
+
+The local engine gives estimates. Its five playing levels are unranked.
+Moving the folder, clearing browsing data or switching browsers may reset progress.
+Use the download button in the game history to keep a PGN copy of a game.
